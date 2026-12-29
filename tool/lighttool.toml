@@ -1,0 +1,9 @@
+[tool]
+id = "io.github.sevgjan.prayer"
+label = "Pray"
+versionCode = 14
+versionName = "0.2.0"
+permissions = ["android.permission.ACCESS_COARSE_LOCATION", "android.permission.ACCESS_FINE_LOCATION", "android.permission.INTERNET", "android.permission.VIBRATE"]
+capabilities = ["alerts"]
+serverPackage = "com.lightos"
+orientation = "portrait"
